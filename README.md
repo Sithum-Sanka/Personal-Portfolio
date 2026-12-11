@@ -14,7 +14,8 @@
 
 | Detail | Information |
 |---|---|
-| **Student Name** | Sithum Sanka |
+| **Student Name** | S.A.K.S.S Ariyasingha |
+| **Registration No** | 2023/ICTS/16 |
 | **Degree Program** | Bachelor of Information and Communication Technology (Honours) |
 | **University** | University of Vavuniya |
 | **Module** | System Analysis and Design (SAD) |
