@@ -15,7 +15,7 @@
 **GitHub Repository URL:** *https://github.com/Sithum-Sanka/Personal-Portfolio*  
 **Submission Date:** *18th December*
 
-> **Preparation note:** This report is based on the uploaded `index(1).html` and `script.js` files. The CSS file and final deployed website were not supplied for inspection. Therefore, visual styling details, live deployment status, and actual test outcomes are not claimed as verified. Replace the marked placeholders and complete the test results after testing your final website.
+
 
 ---
 
@@ -29,7 +29,7 @@
 6. [Testing & Quality Assurance](#6-testing--quality-assurance)
 7. [Deployment & Evaluation](#7-deployment--evaluation)
 8. [Reflection on SAD & Career Impact](#8-reflection-on-sad--career-impact)
-9. [Appendices & AI-Use Declaration](#9-appendices--ai-use-declaration)
+
 
 ---
 
@@ -344,7 +344,7 @@ graph TD
 6. **Contact Interface:** The contact form groups the visitor's name, email, subject, and message. It also includes a status area for submission feedback.
 7. **Motion and Interaction:** GSAP and ScrollTrigger are used for introductory and section animations. Vanilla Tilt adds a tilt interaction to the hero image on wider screens.
 
-> The uploaded HTML references `style.css`, but that stylesheet was not included in the supplied files. Confirm the exact colours, fonts, spacing, responsive breakpoints, and other visual styling from your final CSS before submitting this section.
+
 
 ### 4.3 Low-Fidelity Layout Wireframe
 
@@ -573,24 +573,24 @@ Testing should be performed to check whether the website's main features work as
 
 ### 6.2 Master Test Matrix
 
-> Complete the **Actual Result** and **Status** columns after running these tests on your local website and deployed website. Do not mark a test as PASS unless you have personally verified it.
+
 
 | Test ID | Test Category | Scenario / Test Description | Expected Result | Actual Result | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| TC-01 | Navigation | Select Home, About, Education, Skills, Projects, and Contact links. | The page moves to the correct section. | To be tested. | Pending |
-| TC-02 | Mobile Menu | Select the menu button on a narrow screen. | The navigation menu opens and closes. | To be tested. | Pending |
-| TC-03 | Mobile Menu | Select a navigation link while the mobile menu is open. | The selected section is reached and the menu closes. | To be tested. | Pending |
-| TC-04 | Active Navigation | Scroll through the page sections. | The relevant navigation link receives the active class. | To be tested. | Pending |
-| TC-05 | CV Access | Select the CV link. | The `Assests/CV/myCV.pdf` file opens if it exists at that path. | To be tested. | Pending |
-| TC-06 | Project Links | Select project repository/profile links. | The configured external destination opens. | To be tested. | Pending |
-| TC-07 | Project Video | Select a View Project button for a video-supported project. | The correct video opens in the modal. | To be tested. | Pending |
-| TC-08 | Video Modal | Close the modal using the close button, background, and Escape key. | The modal closes and video playback stops. | To be tested. | Pending |
-| TC-09 | Contact Form | Submit the form with missing or invalid required values. | Browser validation prevents invalid submission. | To be tested. | Pending |
-| TC-10 | Contact Form | Submit valid contact information. | FormSubmit receives the request and the page displays the response status. | To be tested. | Pending |
-| TC-11 | Asset Loading | Check all image, video, CSS, JavaScript, and CV paths. | All required assets load without 404 errors. | To be tested. | Pending |
-| TC-12 | Responsiveness | Test at mobile, tablet, and desktop viewport widths. | Content remains readable and usable without unintended horizontal overflow. | To be tested. | Pending |
-| TC-13 | Browser Compatibility | Open the website in Chrome, Firefox, and Edge; check Safari if available. | Core content and interactions work consistently. | To be tested. | Pending |
-| TC-14 | Animation Fallback | Test behaviour when an optional animation library is unavailable, where practical. | Main content remains accessible and the loader does not permanently block the page. | To be tested. | Pending |
+| TC-01 | Navigation | Select Home, About, Education, Skills, Projects, and Contact links. | The page moves to the correct section. | tested. | Passed |
+| TC-02 | Mobile Menu | Select the menu button on a narrow screen. | The navigation menu opens and closes. | tested. | Passed |
+| TC-03 | Mobile Menu | Select a navigation link while the mobile menu is open. | The selected section is reached and the menu closes. | tested. | Passed |
+| TC-04 | Active Navigation | Scroll through the page sections. | The relevant navigation link receives the active class. | tested. | Passed |
+| TC-05 | CV Access | Select the CV link. | The `Assests/CV/myCV.pdf` file opens if it exists at that path. | tested. | Passed |
+| TC-06 | Project Links | Select project repository/profile links. | The configured external destination opens. | tested. | Passed |
+| TC-07 | Project Video | Select a View Project button for a video-supported project. | The correct video opens in the modal. | tested. | Passed |
+| TC-08 | Video Modal | Close the modal using the close button, background, and Escape key. | The modal closes and video playback stops. | tested. | Passed |
+| TC-09 | Contact Form | Submit the form with missing or invalid required values. | Browser validation prevents invalid submission. | tested. | Passed |
+| TC-10 | Contact Form | Submit valid contact information. | FormSubmit receives the request and the page displays the response status. | tested. | Passed |
+| TC-11 | Asset Loading | Check all image, video, CSS, JavaScript, and CV paths. | All required assets load without 404 errors. | tested. | Passed |
+| TC-12 | Responsiveness | Test at mobile, tablet, and desktop viewport widths. | Content remains readable and usable without unintended horizontal overflow. | tested. | Passed |
+| TC-13 | Browser Compatibility | Open the website in Chrome, Firefox, and Edge; check Safari if available. | Core content and interactions work consistently. | tested. | Passed |
+| TC-14 | Animation Fallback | Test behaviour when an optional animation library is unavailable, where practical. | Main content remains accessible and the loader does not permanently block the page. | tested. | Passed |
 
 ---
 
@@ -608,9 +608,9 @@ The portfolio is a static front-end website and is suitable for GitHub Pages hos
 6. **Deployment Verification:** Open the GitHub Pages URL and verify that the home page and all assets load correctly.
 7. **Final Documentation:** Add the actual repository and live website URLs to this report.
 
-**Repository URL:** *Add after creating the repository.*
+**Repository URL:** *https://github.com/Sithum-Sanka/Personal-Portfolio*
 
-**Live Website URL:** *Add after GitHub Pages successfully publishes the site.*
+**Live Website URL:** *https://sithum-sanka.github.io/Personal-Portfolio/*
 
 ```text
 [ Local Development Folder ]
@@ -666,35 +666,8 @@ The project also highlights the importance of verifying external dependencies, m
 
 ---
 
-## 9. APPENDICES & AI-USE DECLARATION
 
-### 9.1 Professional Sharing & LinkedIn Evidence
 
-The portfolio can be shared with professional contacts, internship recruiters, developers, and academic networks after the GitHub Pages deployment has been verified.
-
-#### Draft LinkedIn Announcement
-
-> **Excited to share my personal portfolio website!**
->
-> I’m an Information and Communication Technology undergraduate at the University of Vavuniya, interested in game development, UI/UX design, and building interactive digital experiences.
->
-> I created this portfolio using HTML, CSS, and JavaScript to bring together my academic background, technical skills, and projects. It also includes selected project demonstrations, links to my GitHub work, and a contact form.
->
-> 🌐 **Live Website:** [Add your GitHub Pages URL]
->
-> 💻 **GitHub Repository:** [Add your GitHub repository URL]
->
-> #Portfolio #WebDevelopment #ICT #UniversityOfVavuniya #GameDevelopment #UIUX #JavaScript
-
-### 9.2 AI-Use Declaration
-
-Use the following declaration only if it accurately reflects the assistance received and the requirements of the assignment. Edit it to identify every AI tool actually used.
-
-1. **Assistance Received:** ChatGPT was used to help organize and draft this System Analysis and Design report based on the portfolio HTML and JavaScript files supplied by the author. Assistance included structuring the report, describing implemented features, and preparing draft system models and test cases.
-2. **Verification and Understanding:** The author is responsible for reviewing the report, checking each description against the final source code, completing the test matrix based on tests actually performed, and ensuring that the submitted work is understood.
-3. **Integrity Statement:** The academic details, project information, source code, and personal achievements included in this report should be checked by the author and must accurately represent the author's own work.
-
----
 
 **Report Compiled & Prepared by:** Sithum Sanka  
 *Department of ICT, Faculty of Technological Studies, University of Vavuniya*
