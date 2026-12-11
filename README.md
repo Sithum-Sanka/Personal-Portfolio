@@ -9,11 +9,11 @@
 **Student Name:** Sithum Sanka  
 **Degree Program:** Bachelor of Information and Communication Technology (Honours) — BICT (Hons.)  
 **Academic Year / Level:** Undergraduate — University of Vavuniya  
-**Module Name & Code:** System Analysis and Design (SAD) — *Insert the official module code*  
+**Module Name & Code:** System Analysis and Design (SAD) — *TICT2252*  
 **Department / Faculty:** Department of ICT, Faculty of Technological Studies, University of Vavuniya  
-**Live Website URL:** *Add your GitHub Pages URL after deployment*  
-**GitHub Repository URL:** *Add your GitHub repository URL*  
-**Submission Date:** *Insert your actual submission date*
+**Live Website URL:** *https://sithum-sanka.github.io/Personal-Portfolio/*
+**GitHub Repository URL:** *https://github.com/Sithum-Sanka/Personal-Portfolio*  
+**Submission Date:** *18 th December*
 
 > **Preparation note:** This report is based on the uploaded `index(1).html` and `script.js` files. The CSS file and final deployed website were not supplied for inspection. Therefore, visual styling details, live deployment status, and actual test outcomes are not claimed as verified. Replace the marked placeholders and complete the test results after testing your final website.
 
