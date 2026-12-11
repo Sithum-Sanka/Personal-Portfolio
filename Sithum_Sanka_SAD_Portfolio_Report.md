@@ -6,7 +6,8 @@
 
 # SYSTEM ANALYSIS AND DESIGN REPORT: PROFESSIONAL PERSONAL PORTFOLIO WEBSITE
 
-**Student Name:** Sithum Sanka  
+**Student Name:** S.A.K.S.S Ariyasingha
+**Registration No:** 2023/ICTS/16
 **Degree Program:** Bachelor of Information and Communication Technology (Honours) — BICT (Hons.)  
 **Academic Year / Level:** Undergraduate — University of Vavuniya  
 **Module Name & Code:** System Analysis and Design (SAD) — *TICT2252*  
